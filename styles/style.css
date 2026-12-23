@@ -1,5 +1,122 @@
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  background-image: var(--bg-image);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-color: var(--bg-color);
+}
+
+.header {
+  height: 100vh;
+  min-height: 668px;
+  position: relative;
+}
+
+.header__theme-menu-list {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  justify-self: end;
+  gap: 10px;
+  padding-top: 75px;
+  padding-right: 10px;
+  list-style: none;
+}
+
+.header__theme-menu-button  {
+  background-color: transparent;
+  color: #FF0070;
+  font-family: IBM Plex Mono;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 18px;
+  text-transform: lowercase;
+  border: none;
+  cursor: pointer;
+}
+
+.header__theme-menu-button_active {
+  border: solid 1px #FF0070;
+  cursor: default;
+}
+
+.decorative-rec {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding-right: 38px;
+  color: #FF0070;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-size: 18px;
+  line-height: 18px;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+.decorative-rec::after {
+  content: '';
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #FF0070;
+}
+
+.decorated-zone {
+  position: relative;
+}
+
+.decorated-zone::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 25.04px;
+  height: 25px;
+  border-top: 1px solid #FF0070;
+  border-right: 1px solid #FF0070;
+}
+
+.decorated-zone::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 10px;
+  width: 25.04px;
+  height: 25px;
+  border-bottom: 1px solid #FF0070;
+  border-left: 1px solid #FF0070;
+}
+
+.header_title {
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 700;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 83%;
+  color: #DB00FF;
+  text-shadow: 4px 4px 0 var(--accent-color);
+  padding-left: 10px;
+  padding-top: 65px;
+}
+
+@media(width:768px) {
+  .header_title {
+  font-size: (7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+}
+
+.title-text {
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23.4px;
+  margin-top: 55px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.title-decor {
+  color: #000028;
+  background-color: #FF0070;
 }
