@@ -1,4 +1,4 @@
-:root {
+:root.theme-dark {
   --bg-image: url('../images/cover-image-dark.png');
   --bg-color: #00052e;
   --accent-color: #ff0070;

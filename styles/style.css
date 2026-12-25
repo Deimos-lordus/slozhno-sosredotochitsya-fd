@@ -39,6 +39,15 @@
   cursor: pointer;
 }
 
+.header__theme-menu-button:hover {
+  border: 1px solid var(--hover-title-button);
+}
+
+.header__theme-menu-button:focus-visible {
+  outline: none;
+  text-decoration: underline;
+}
+
 .header__theme-menu-button_active {
   border: solid 1px var(--accent-color);
   cursor: default;
@@ -207,9 +216,9 @@
   text-decoration: underline;
 }
 
-.card-link:focus {
+.card-link:focus-visible {
   text-decoration: none;
-  border: 1px solid var(--card-text);
+  outline: 1px solid var(--card-text);
 }
 
 .about-con {
